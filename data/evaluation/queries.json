@@ -1,0 +1,36 @@
+[
+  {
+    "query": "How does retrieval augmented generation provide context to language models?",
+    "relevant_chunk_ids": ["rag_basics.txt:0"]
+  },
+  {
+    "query": "How do vector databases store embeddings and perform similarity search?",
+    "relevant_chunk_ids": ["vector_databases.txt:0"]
+  },
+  {
+    "query": "Explain BM25 and how sparse retrieval ranks documents.",
+    "relevant_chunk_ids": ["sparse_retrieval.txt:0"]
+  },
+  {
+    "query": "How does maximal marginal relevance improve diversity in search results?",
+    "relevant_chunk_ids": ["reranking.txt:0"]
+  },
+  {
+    "query": "What is the difference between dense embeddings and keyword-based sparse retrieval?",
+    "relevant_chunk_ids": [
+      "vector_databases.txt:0",
+      "sparse_retrieval.txt:0"
+    ]
+  },
+  {
+    "query": "How does cross-encoder reranking calculate relevance scores?",
+    "relevant_chunk_ids": [
+      "reranking.txt:0",
+      "reranking.txt:1"
+    ]
+  },
+  {
+    "query": "How does BM25 use keywords to find relevant documents?",
+    "relevant_chunk_ids": ["sparse_retrieval.txt:1"]
+  }
+]

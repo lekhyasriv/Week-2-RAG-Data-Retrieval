@@ -1,0 +1,51 @@
+{
+    "configuration": {
+        "corpus_documents": 4,
+        "total_chunks": 6,
+        "query_count": 7,
+        "retrieval_methods": [
+            "dense",
+            "sparse",
+            "hybrid",
+            "mmr"
+        ],
+        "top_k": 3,
+        "chunking_strategy": "recursive",
+        "chunk_size": 500,
+        "overlap": 50
+    },
+    "results": {
+        "dense": {
+            "precision@3": 0.42857142857142855,
+            "recall@3": 1.0,
+            "hit_rate@3": 1.0,
+            "mrr": 1.0,
+            "ndcg@3": 1.0,
+            "avg_latency_seconds": 0.00936692271508426
+        },
+        "sparse": {
+            "precision@3": 0.38095238095238093,
+            "recall@3": 0.9285714285714286,
+            "hit_rate@3": 1.0,
+            "mrr": 0.9285714285714286,
+            "ndcg@3": 0.8920109923338452,
+            "avg_latency_seconds": 0.00010210685754178226
+        },
+        "hybrid": {
+            "precision@3": 0.42857142857142855,
+            "recall@3": 1.0,
+            "hit_rate@3": 1.0,
+            "mrr": 1.0,
+            "ndcg@3": 0.9885315413068839,
+            "avg_latency_seconds": 0.007364803857074419
+        },
+        "mmr": {
+            "precision@3": 0.42857142857142855,
+            "recall@3": 1.0,
+            "hit_rate@3": 1.0,
+            "mrr": 1.0,
+            "ndcg@3": 1.0,
+            "avg_latency_seconds": 0.024327095428036825
+        }
+    }
+}
